@@ -1,0 +1,516 @@
+site_id,permit_date,permit_qtr,on_deq_list,n_sources,sources,best_status
+11541,2007-02-26,2007Q1,no,1,PDF equipment original permit date in 11541-3,reviewed
+11541,2008-02-13,2008Q1,no,2,PDF supersedes sentence in 11541-3 p.1; PDF equipment original permit date in 11541-3,reviewed
+11541,2008-05-16,2008Q2,yes,2,DEQ list (11541-3); PDF equipment original permit date in 11541-3,DEQ list
+11790,2016-08-23,2016Q3,yes,2,DEQ list (11790-1); PDF equipment original permit date in 11790-1,DEQ list
+21527,2022-09-23,2022Q3,no,1,PDF supersedes sentence in 21527-15 p.1,automatic
+21527,2023-09-19,2023Q3,yes,2,DEQ list (21527-15); PDF equipment original permit date in 21527-15,DEQ list
+21527,2024-04-24,2024Q2,yes,1,DEQ list (21527-7),DEQ list
+30142,2012-02-09,2012Q1,no,1,PDF supersedes sentence in 30142-3 p.1,automatic
+30142,2025-02-12,2025Q1,yes,2,DEQ list (30142-3); PDF equipment original permit date in 30142-3,DEQ list
+41064,2008-03-21,2008Q1,no,2,PDF introduction permit list in 41064-8 p.4; PDF equipment original permit date in 41064-8,reviewed
+41064,2009-09-23,2009Q3,no,1,PDF introduction permit list in 41064-8 p.4,reviewed
+41064,2010-08-19,2010Q3,no,1,PDF introduction permit list in 41064-8 p.4,reviewed
+41064,2015-01-14,2015Q1,no,1,PDF introduction permit list in 41064-8 p.4,reviewed
+41064,2015-06-10,2015Q2,no,2,PDF introduction permit list in 41064-8 p.4; PDF equipment original permit date in 41064-8,reviewed
+41064,2016-01-13,2016Q1,no,2,PDF supersedes sentence in 41064-8 p.1; PDF introduction permit list in 41064-8 p.4,reviewed
+41064,2018-03-09,2018Q1,no,2,PDF supersedes sentence in 41064-8 p.1; PDF introduction permit list in 41064-8 p.4,reviewed
+41064,2018-08-10,2018Q3,yes,3,DEQ list (41064-8); PDF introduction permit list in 41064-8 p.4; PDF equipment original permit date in 41064-8,DEQ list
+51232,2023-09-01,2023Q3,no,1,PDF supersedes sentence in 51232-16 p.1,automatic
+51232,2024-06-24,2024Q2,yes,2,DEQ list (51232-16); PDF equipment original permit date in 51232-16,DEQ list
+52173,2007-03-23,2007Q1,yes,1,DEQ list (52173-1),DEQ list
+52221,2024-06-03,2024Q2,no,1,PDF supersedes sentence in 52221-9 p.1,automatic
+52221,2026-01-12,2026Q1,yes,2,DEQ list (52221-9); PDF equipment original permit date in 52221-9,DEQ list
+52281,2025-07-10,2025Q3,yes,3,DEQ list (52281); PDF supersedes sentence in 52281-10 p.1; PDF introduction permit list in 52281-10 p.4,DEQ list
+52281,2026-01-22,2026Q1,yes,1,DEQ list (52281-10),DEQ list
+52299,2011-05-06,2011Q2,no,1,PDF supersedes sentence in 52299-3 p.1,automatic
+52299,2013-09-12,2013Q3,yes,2,DEQ list (52299-3); PDF equipment original permit date in 52299-3,DEQ list
+52403,2020-01-13,2020Q1,no,1,PDF supersedes sentence in 52403-9 p.1,automatic
+52403,2021-02-09,2021Q1,yes,2,DEQ list (52403-9); PDF equipment original permit date in 52403-9,DEQ list
+52432,2012-10-11,2012Q4,no,2,PDF introduction permit list in 52432-6 p.4; PDF equipment original permit date in 52432-6,automatic
+52432,2023-11-08,2023Q4,no,2,PDF introduction permit list in 52432-6 p.4; PDF equipment original permit date in 52432-6,automatic
+52432,2024-11-14,2024Q4,no,2,PDF introduction permit list in 52432-6 p.4; PDF equipment original permit date in 52432-6,automatic
+52432,2025-07-07,2025Q3,yes,3,DEQ list (52432); PDF supersedes sentence in 52432-6 p.1; PDF introduction permit list in 52432-6 p.4,DEQ list
+52432,2026-04-09,2026Q2,yes,3,DEQ list (52432-6); PDF introduction permit list in 52432-6 p.4; PDF equipment original permit date in 52432-6,DEQ list
+52629,2017-10-12,2017Q4,no,1,PDF equipment original permit date in 52629-4,reviewed
+52629,2017-12-20,2017Q4,no,1,PDF equipment original permit date in 52629-4,reviewed
+52629,2018-07-03,2018Q3,no,1,PDF supersedes sentence in 52629-4 p.3,reviewed
+52629,2019-06-27,2019Q2,yes,2,DEQ list (52629-4); PDF equipment original permit date in 52629-4,DEQ list
+52820,2022-08-03,2022Q3,no,1,PDF supersedes sentence in 52820-3 p.1,automatic
+52820,2023-09-05,2023Q3,yes,2,DEQ list (52820-3); PDF equipment original permit date in 52820-3,DEQ list
+52903,2023-09-19,2023Q3,yes,3,DEQ list (52903-4); PDF supersedes sentence in 52903-5 p.1; PDF introduction permit list in 52903-5 p.4,DEQ list
+52903,2026-09-29,2026Q3,yes,1,DEQ list (52903-5),DEQ list
+52949,2022-01-06,2022Q1,no,1,PDF supersedes sentence in 52949-2 p.1,automatic
+52949,2023-09-28,2023Q3,yes,1,DEQ list (52949-2),DEQ list
+52973,2022-06-07,2022Q2,yes,1,DEQ list (52973),DEQ list
+52973,2025-07-23,2025Q3,yes,2,DEQ list (52973-2); PDF equipment original permit date in 52973-2,DEQ list
+53071,2023-07-12,2023Q3,yes,2,DEQ list (53071-1); PDF equipment original permit date in 53071-1,DEQ list
+53072,2023-07-13,2023Q3,yes,2,DEQ list (53072-1); PDF equipment original permit date in 53072-1,DEQ list
+53086,2023-07-11,2023Q3,no,2,PDF supersedes sentence in 53086-2 p.3; PDF introduction permit list in 53086-2 p.4,automatic
+53086,2025-04-22,2025Q2,yes,2,DEQ list (53086-2); PDF introduction permit list in 53086-2 p.4,DEQ list
+53197,2025-02-14,2025Q1,yes,2,DEQ list (53197-1); PDF supersedes sentence in 53197-2 p.1,DEQ list
+53197,2026-07-21,2026Q3,yes,1,DEQ list (53197-2),DEQ list
+53198,2025-05-01,2025Q2,yes,2,DEQ list (53198-1); PDF introduction permit list in 53198-1 p.4,DEQ list
+53259,2026-04-22,2026Q2,yes,2,DEQ list (53259-1); PDF equipment original permit date in 53259-1,DEQ list
+53266,2026-05-07,2026Q2,yes,1,DEQ list (53266-1),DEQ list
+60353,2014-04-11,2014Q2,no,2,PDF supersedes sentence in 60353-5; PDF equipment original permit date in 60353-5,reviewed
+60353,2015-08-07,2015Q3,yes,2,DEQ list (60353-5); PDF equipment original permit date in 60353-5,DEQ list
+61610,2013-01-31,2013Q1,yes,1,DEQ list (61610),DEQ list
+71804,2004-01-08,2004Q1,no,2,PDF supersedes sentence in 71804-3 p.1; PDF equipment original permit date in 71804-3,reviewed
+71804,2009-02-27,2009Q1,yes,2,DEQ list (71804-3); PDF equipment original permit date in 71804-3,DEQ list
+71804,2016-11-09,2016Q4,yes,2,DEQ list (71804-4); PDF equipment original permit date in 71804-4,DEQ list
+72296,2011-11-23,2011Q4,no,1,PDF supersedes sentence in 72296-5 p.1,reviewed
+72296,2013-01-31,2013Q1,yes,2,DEQ list (72296-5); PDF equipment original permit date in 72296-5,DEQ list
+72346,2015-02-13,2015Q1,yes,1,DEQ list (72346),DEQ list
+72367,2005-12-21,2005Q4,no,2,PDF supersedes sentence in 72367-4 p.1; PDF equipment original permit date in 72367-4,automatic
+72367,2020-02-26,2020Q1,yes,2,DEQ list (72367-4); PDF equipment original permit date in 72367-4,DEQ list
+72368,2003-12-29,2003Q4,no,1,PDF supersedes sentence in 72368-4 p.1,automatic
+72368,2009-08-28,2009Q3,yes,2,DEQ list (72368-4); PDF equipment original permit date in 72368-4,DEQ list
+72374,2005-08-01,2005Q3,no,1,PDF equipment original permit date in 72374-4,reviewed
+72374,2012-10-18,2012Q4,no,1,PDF supersedes sentence in 72374-4 p.1,reviewed
+72374,2014-03-27,2014Q1,yes,1,DEQ list (72374-4),DEQ list
+72375,2006-01-31,2006Q1,no,1,PDF equipment original permit date in 72375-9,automatic
+72375,2011-02-11,2011Q1,no,1,PDF equipment original permit date in 72375-9,automatic
+72375,2014-04-04,2014Q2,yes,3,DEQ list (72375); PDF supersedes sentence in 72375-9 p.1; PDF equipment original permit date in 72375-9,DEQ list
+72375,2026-03-10,2026Q1,yes,2,DEQ list (72375-9); PDF equipment original permit date in 72375-9,DEQ list
+73105,2007-07-26,2007Q3,yes,1,DEQ list (73105-2),DEQ list
+73158,2001-06-29,2001Q2,no,1,PDF supersedes sentence in 73158-3 p.1,reviewed
+73158,2003-09-16,2003Q3,yes,1,DEQ list (73158-3),DEQ list
+73160,2007-06-20,2007Q2,no,1,PDF equipment original permit date in 73160-6,reviewed
+73160,2007-07-27,2007Q3,no,1,PDF equipment original permit date in 73160-6,reviewed
+73160,2014-01-30,2014Q1,no,1,PDF supersedes sentence in 73160-6 p.1,reviewed
+73160,2019-10-30,2019Q4,yes,2,DEQ list (73160-6); PDF equipment original permit date in 73160-6,DEQ list
+73162,2004-07-12,2004Q3,no,1,PDF supersedes sentence in 73162-3 p.1,automatic
+73162,2010-03-05,2010Q1,yes,2,DEQ list (73162-3); PDF equipment original permit date in 73162-3,DEQ list
+73170,2000-11-22,2000Q4,yes,1,DEQ list (73170-1),DEQ list
+73180,2001-05-16,2001Q2,no,1,PDF equipment original permit date in 73180-4,automatic
+73180,2003-08-01,2003Q3,no,1,PDF introduction permit list in 73180-4 p.4,automatic
+73180,2007-06-19,2007Q2,no,1,PDF supersedes sentence in 73180-4 p.1,automatic
+73180,2008-08-07,2008Q3,yes,2,DEQ list (73180-4); PDF equipment original permit date in 73180-4,DEQ list
+73199,2001-06-29,2001Q2,no,1,PDF supersedes sentence in 73199-3 p.1,automatic
+73199,2003-10-15,2003Q4,no,1,PDF equipment original permit date in 73199-3,automatic
+73199,2009-04-28,2009Q2,yes,2,DEQ list (73199-3); PDF equipment original permit date in 73199-3,DEQ list
+73200,2006-10-19,2006Q4,yes,2,DEQ list (73200-2); PDF equipment original permit date in 73200-2,DEQ list
+73200,2007-10-18,2007Q4,yes,1,DEQ list (73200-3),DEQ list
+73230,2009-01-09,2009Q1,yes,2,DEQ list (73230-2); PDF equipment original permit date in 73230-2,DEQ list
+73233,2002-10-31,2002Q4,no,1,PDF equipment original permit date in 73233-8,automatic
+73233,2003-09-05,2003Q3,no,1,PDF equipment original permit date in 73233-8,automatic
+73233,2006-10-13,2006Q4,no,1,PDF equipment original permit date in 73233-8,automatic
+73233,2007-11-07,2007Q4,no,1,PDF equipment original permit date in 73233-8,automatic
+73233,2010-02-10,2010Q1,no,1,PDF equipment original permit date in 73233-8,automatic
+73233,2010-04-08,2010Q2,no,1,PDF equipment original permit date in 73233-8,automatic
+73233,2015-03-31,2015Q1,no,2,PDF supersedes sentence in 73233-8 p.1; PDF equipment original permit date in 73233-8,automatic
+73233,2024-03-19,2024Q1,yes,2,DEQ list (73233-8); PDF equipment original permit date in 73233-8,DEQ list
+73240,2002-11-13,2002Q4,no,2,PDF introduction permit list in 73240-4 p.4; PDF equipment original permit date in 73240-4,automatic
+73240,2007-06-20,2007Q2,no,2,PDF introduction permit list in 73240-4 p.4; PDF equipment original permit date in 73240-4,automatic
+73240,2009-05-08,2009Q2,no,2,PDF supersedes sentence in 73240-4 p.1; PDF introduction permit list in 73240-4 p.4,automatic
+73240,2024-09-20,2024Q3,no,2,PDF introduction permit list in 73240-4 p.4; PDF equipment original permit date in 73240-4,automatic
+73240,2024-09-24,2024Q3,yes,1,DEQ list (73240-4),DEQ list
+73293,2004-12-10,2004Q4,no,1,PDF supersedes sentence in 73293-2 p.1,reviewed
+73293,2010-08-12,2010Q3,yes,2,DEQ list (73293-2); PDF equipment original permit date in 73293-2,DEQ list
+73294,2013-05-29,2013Q2,no,1,PDF supersedes sentence in 73294-16 p.3,automatic
+73294,2024-10-11,2024Q4,yes,2,DEQ list (73294-16); PDF equipment original permit date in 73294-16,DEQ list
+73326,2005-07-14,2005Q3,yes,1,DEQ list (73326-1),DEQ list
+73341,2005-12-13,2005Q4,no,1,PDF supersedes sentence in 73341-2 p.1,reviewed
+73341,2008-07-25,2008Q3,yes,2,DEQ list (73341-2); PDF equipment original permit date in 73341-2,DEQ list
+73355,2006-05-17,2006Q2,no,1,PDF equipment original permit date in 73355-21,automatic
+73355,2010-04-14,2010Q2,no,1,PDF equipment original permit date in 73355-21,automatic
+73355,2010-05-27,2010Q2,no,1,PDF equipment original permit date in 73355-21,automatic
+73355,2011-05-25,2011Q2,no,1,PDF equipment original permit date in 73355-21,automatic
+73355,2012-04-09,2012Q2,no,1,PDF equipment original permit date in 73355-21,automatic
+73355,2012-06-14,2012Q2,no,1,PDF equipment original permit date in 73355-21,automatic
+73355,2013-05-30,2013Q2,no,1,PDF equipment original permit date in 73355-21,automatic
+73355,2013-07-26,2013Q3,no,2,PDF supersedes sentence in 73355-21 p.1; PDF equipment original permit date in 73355-21,automatic
+73355,2025-05-19,2025Q2,yes,2,DEQ list (73355-21); PDF equipment original permit date in 73355-21,DEQ list
+73363,2006-08-15,2006Q3,no,2,PDF supersedes sentence in 73363-2 p.1; PDF equipment original permit date in 73363-2,reviewed
+73363,2014-07-16,2014Q3,yes,2,DEQ list (73363-2); PDF equipment original permit date in 73363-2,DEQ list
+73369,2007-09-26,2007Q3,yes,2,DEQ list (73369); PDF supersedes sentence in 73369-3 p.1,DEQ list
+73369,2025-09-16,2025Q3,yes,1,DEQ list (73369-3),DEQ list
+73370,2005-03-24,2005Q1,no,1,PDF equipment original permit date in 73370-12,reviewed
+73370,2010-11-18,2010Q4,no,1,PDF supersedes sentence in 73370-12,reviewed
+73370,2013-08-27,2013Q3,yes,2,DEQ list (73370-12); PDF equipment original permit date in 73370-12,DEQ list
+73370,2016-12-07,2016Q4,yes,2,DEQ list (73370-15); PDF equipment original permit date in 73370-15,DEQ list
+73370,2017-08-23,2017Q3,yes,2,DEQ list (73370-16); PDF equipment original permit date in 73370-16,DEQ list
+73567,2007-11-07,2007Q4,yes,1,DEQ list (73567-1),DEQ list
+73633,2008-07-01,2008Q3,yes,1,DEQ list (73633),DEQ list
+73643,2007-12-19,2007Q4,yes,2,DEQ list (73643-1); PDF equipment original permit date in 73643-1,DEQ list
+73643,2009-02-25,2009Q1,no,1,PDF supersedes sentence in 73643-3 p.1,reviewed
+73643,2009-08-28,2009Q3,yes,3,DEQ list (73643-3); PDF equipment original permit date in 73643-3; PDF supersedes sentence in 73643-4,DEQ list
+73643,2010-04-29,2010Q2,yes,1,DEQ list (73643-4),DEQ list
+73643,2011-10-13,2011Q4,yes,1,DEQ list (73643-5),DEQ list
+73670,2013-02-08,2013Q1,no,1,PDF equipment original permit date in 73670-12,reviewed
+73670,2014-01-29,2014Q1,no,2,PDF supersedes sentence in 73670-12 p.1; PDF equipment original permit date in 73670-12,reviewed
+73670,2017-10-04,2017Q4,yes,2,DEQ list (73670-12); PDF equipment original permit date in 73670-12,DEQ list
+73670,2025-03-14,2025Q1,yes,1,DEQ list (73670-14),DEQ list
+73683,2018-08-01,2018Q3,no,1,PDF supersedes sentence in 73683-12 p.1,automatic
+73683,2021-08-24,2021Q3,yes,2,DEQ list (73683-12); PDF equipment original permit date in 73683-12,DEQ list
+73717,2009-01-15,2009Q1,yes,2,DEQ list (73717-1); PDF equipment original permit date in 73717-1,DEQ list
+73717,2019-05-29,2019Q2,yes,2,DEQ list (73717-3); PDF equipment original permit date in 73717-3,DEQ list
+73741,2009-04-10,2009Q2,no,2,PDF introduction permit list in 73741-23 p.4; PDF equipment original permit date in 73741-23,automatic
+73741,2010-02-01,2010Q1,no,1,PDF equipment original permit date in 73741-23,automatic
+73741,2010-05-14,2010Q2,no,2,PDF introduction permit list in 73741-23 p.4; PDF equipment original permit date in 73741-23,automatic
+73741,2010-06-16,2010Q2,no,1,PDF introduction permit list in 73741-23 p.4,automatic
+73741,2010-11-23,2010Q4,no,2,PDF introduction permit list in 73741-23 p.4; PDF equipment original permit date in 73741-23,automatic
+73741,2011-04-21,2011Q2,no,2,PDF introduction permit list in 73741-23 p.4; PDF equipment original permit date in 73741-23,automatic
+73741,2011-10-05,2011Q4,no,2,PDF introduction permit list in 73741-23 p.4; PDF equipment original permit date in 73741-23,automatic
+73741,2012-01-31,2012Q1,no,2,PDF introduction permit list in 73741-23 p.4; PDF equipment original permit date in 73741-23,automatic
+73741,2013-06-12,2013Q2,no,2,PDF introduction permit list in 73741-23 p.4; PDF equipment original permit date in 73741-23,automatic
+73741,2013-10-29,2013Q4,no,2,PDF introduction permit list in 73741-23 p.4; PDF equipment original permit date in 73741-23,automatic
+73741,2018-08-06,2018Q3,no,2,PDF introduction permit list in 73741-23 p.4; PDF equipment original permit date in 73741-23,automatic
+73741,2019-03-25,2019Q1,no,2,PDF introduction permit list in 73741-23 p.4; PDF equipment original permit date in 73741-23,automatic
+73741,2024-06-18,2024Q2,no,2,PDF introduction permit list in 73741-23 p.4; PDF equipment original permit date in 73741-23,automatic
+73741,2025-05-21,2025Q2,yes,3,DEQ list (73741); PDF supersedes sentence in 73741-23 p.1; PDF introduction permit list in 73741-23 p.4,DEQ list
+73741,2026-01-20,2026Q1,yes,3,DEQ list (73741-23); PDF introduction permit list in 73741-23 p.4; PDF equipment original permit date in 73741-23,DEQ list
+73743,2010-08-05,2010Q3,no,1,PDF equipment original permit date in 73743-7,automatic
+73743,2017-05-18,2017Q2,no,1,PDF equipment original permit date in 73743-7,automatic
+73743,2022-06-01,2022Q2,no,1,PDF equipment original permit date in 73743-7,automatic
+73743,2025-08-04,2025Q3,yes,2,DEQ list (73743-7); PDF equipment original permit date in 73743-7,DEQ list
+73757,2009-11-23,2009Q4,no,1,PDF introduction permit list in 73757-6 p.4,automatic
+73757,2010-10-18,2010Q4,no,1,PDF introduction permit list in 73757-6 p.4,automatic
+73757,2011-06-21,2011Q2,no,3,PDF supersedes sentence in 73757-6 p.1; PDF introduction permit list in 73757-6 p.4; PDF equipment original permit date in 73757-6,automatic
+73757,2014-01-30,2014Q1,no,1,PDF introduction permit list in 73757-6 p.4,automatic
+73757,2024-07-30,2024Q3,yes,3,DEQ list (73757-6); PDF introduction permit list in 73757-6 p.4; PDF equipment original permit date in 73757-6,DEQ list
+73790,2011-04-21,2011Q2,yes,1,DEQ list (73790),DEQ list
+73798,2011-03-02,2011Q1,yes,1,DEQ list (73798-1),DEQ list
+73808,2010-08-30,2010Q3,yes,1,DEQ list (73808),DEQ list
+73809,2010-06-03,2010Q2,yes,1,DEQ list (73809-1),DEQ list
+73813,2011-01-26,2011Q1,yes,2,DEQ list (73813-1); PDF equipment original permit date in 73813-1,DEQ list
+73823,2010-11-02,2010Q4,no,1,PDF supersedes sentence in 73823-2 p.1,reviewed
+73823,2014-11-17,2014Q4,yes,1,DEQ list (73823-2),DEQ list
+73853,2013-05-20,2013Q2,no,1,PDF equipment original permit date in 73853-13,automatic
+73853,2020-07-22,2020Q3,no,1,PDF equipment original permit date in 73853-13,automatic
+73853,2021-03-04,2021Q1,no,1,PDF equipment original permit date in 73853-13,automatic
+73853,2023-02-03,2023Q1,no,1,PDF supersedes sentence in 73853-13 p.1,automatic
+73853,2024-08-27,2024Q3,yes,2,DEQ list (73853-13); PDF equipment original permit date in 73853-13,DEQ list
+73860,2011-04-21,2011Q2,no,1,PDF equipment original permit date in 73860-16,reviewed
+73860,2011-08-09,2011Q3,no,1,PDF equipment original permit date in 73860-16,reviewed
+73860,2012-01-26,2012Q1,no,1,PDF equipment original permit date in 73860-16,reviewed
+73860,2012-03-23,2012Q1,no,1,PDF equipment original permit date in 73860-16,reviewed
+73860,2013-02-07,2013Q1,no,1,PDF equipment original permit date in 73860-16,reviewed
+73860,2015-12-15,2015Q4,no,1,PDF equipment original permit date in 73860-16,reviewed
+73860,2016-02-24,2016Q1,no,1,PDF equipment original permit date in 73860-16,reviewed
+73860,2022-02-09,2022Q1,no,2,PDF introduction permit list in 73860-16 p.4; PDF equipment original permit date in 73860-16,reviewed
+73860,2024-05-10,2024Q2,no,3,PDF supersedes sentence in 73860-16 p.1; PDF introduction permit list in 73860-16 p.4; PDF equipment original permit date in 73860-16,reviewed
+73860,2025-01-30,2025Q1,yes,3,DEQ list (73860-16); PDF introduction permit list in 73860-16 p.4; PDF equipment original permit date in 73860-16,DEQ list
+73868,2011-04-14,2011Q2,yes,2,DEQ list (73868-1); PDF equipment original permit date in 73868-1,DEQ list
+73872,2011-05-23,2011Q2,yes,1,DEQ list (73872-1),DEQ list
+73935,2013-12-10,2013Q4,no,2,PDF introduction permit list in 73935-7 p.4; PDF equipment original permit date in 73935-7,automatic
+73935,2015-06-23,2015Q2,no,1,PDF introduction permit list in 73935-7 p.4,automatic
+73935,2018-07-27,2018Q3,no,2,PDF introduction permit list in 73935-7 p.4; PDF equipment original permit date in 73935-7,automatic
+73935,2018-08-01,2018Q3,no,1,PDF introduction permit list in 73935-7 p.4,automatic
+73935,2020-06-02,2020Q2,no,1,PDF equipment original permit date in 73935-7,automatic
+73935,2020-06-03,2020Q2,no,2,PDF supersedes sentence in 73935-7 p.3; PDF introduction permit list in 73935-7 p.4,automatic
+73935,2024-12-03,2024Q4,yes,3,DEQ list (73935-7); PDF introduction permit list in 73935-7 p.4; PDF equipment original permit date in 73935-7,DEQ list
+73939,2011-09-19,2011Q3,yes,1,DEQ list (73939),DEQ list
+73946,2017-01-18,2017Q1,no,1,PDF equipment original permit date in 73946-6,automatic
+73946,2020-10-28,2020Q4,no,1,PDF supersedes sentence in 73946-6 p.1,automatic
+73946,2024-10-01,2024Q4,yes,2,DEQ list (73946-6); PDF equipment original permit date in 73946-6,DEQ list
+73950,2011-09-19,2011Q3,yes,1,DEQ list (73950-1),DEQ list
+73954,2011-11-11,2011Q4,yes,2,DEQ list (73954-1); PDF equipment original permit date in 73954-1,DEQ list
+73977,2012-04-09,2012Q2,yes,2,DEQ list (73977-1); PDF supersedes sentence in 73977-2,DEQ list
+73977,2013-08-19,2013Q3,yes,1,DEQ list (73977-2),DEQ list
+73995,2012-04-25,2012Q2,no,1,PDF equipment original permit date in 73995-5,reviewed
+73995,2012-07-02,2012Q3,no,1,PDF equipment original permit date in 73995-5,reviewed
+73995,2013-01-11,2013Q1,no,1,PDF equipment original permit date in 73995-5,reviewed
+73995,2013-10-22,2013Q4,no,2,PDF supersedes sentence in 73995-5 p.1; PDF equipment original permit date in 73995-5,reviewed
+73995,2014-05-08,2014Q2,yes,2,DEQ list (73995-5); PDF equipment original permit date in 73995-5,DEQ list
+74020,2013-01-10,2013Q1,yes,1,DEQ list (74020-1),DEQ list
+74049,2016-12-09,2016Q4,no,1,PDF supersedes sentence in 74049-9 p.3,automatic
+74049,2024-05-08,2024Q2,yes,2,DEQ list (74049-9); PDF equipment original permit date in 74049-9,DEQ list
+74051,2014-08-08,2014Q3,yes,1,DEQ list (74051-2),DEQ list
+74052,2013-09-27,2013Q3,no,1,PDF equipment original permit date in 74052-9,automatic
+74052,2013-11-12,2013Q4,no,1,PDF equipment original permit date in 74052-9,automatic
+74052,2014-01-22,2014Q1,no,1,PDF equipment original permit date in 74052-9,automatic
+74052,2015-04-07,2015Q2,no,1,PDF equipment original permit date in 74052-9,automatic
+74052,2020-01-13,2020Q1,no,1,PDF equipment original permit date in 74052-9,automatic
+74052,2020-10-27,2020Q4,no,2,PDF supersedes sentence in 74052-9 p.3; PDF equipment original permit date in 74052-9,automatic
+74052,2023-04-25,2023Q2,yes,2,DEQ list (74052-9); PDF equipment original permit date in 74052-9,DEQ list
+74060,2014-07-31,2014Q3,yes,2,DEQ list (74060-2); PDF equipment original permit date in 74060-2,DEQ list
+74063,2014-02-14,2014Q1,no,1,PDF introduction permit list in 74063-5 p.4,automatic
+74063,2016-06-02,2016Q2,no,2,PDF introduction permit list in 74063-5 p.4; PDF equipment original permit date in 74063-5,automatic
+74063,2023-10-12,2023Q4,no,2,PDF introduction permit list in 74063-5 p.4; PDF equipment original permit date in 74063-5,automatic
+74063,2024-05-28,2024Q2,yes,4,DEQ list (74063-4); PDF supersedes sentence in 74063-5 p.1; PDF introduction permit list in 74063-5 p.4; PDF equipment original permit date in 74063-5,DEQ list
+74063,2026-07-07,2026Q3,yes,3,DEQ list (74063-5); PDF introduction permit list in 74063-5 p.4; PDF equipment original permit date in 74063-5,DEQ list
+74064,2014-02-14,2014Q1,yes,2,DEQ list (74064-1); PDF equipment original permit date in 74064-1,DEQ list
+74074,2022-05-18,2022Q2,yes,1,DEQ list (74074-6),DEQ list
+74079,2015-02-13,2015Q1,no,1,PDF equipment original permit date in 74079-5,automatic
+74079,2020-08-20,2020Q3,no,2,PDF supersedes sentence in 74079-5 p.1; PDF equipment original permit date in 74079-5,automatic
+74079,2021-04-28,2021Q2,no,1,PDF equipment original permit date in 74079-5,automatic
+74079,2025-08-21,2025Q3,yes,1,DEQ list (74079-5),DEQ list
+74080,2015-04-07,2015Q2,no,2,PDF introduction permit list in 74080-8 p.4; PDF equipment original permit date in 74080-8,reviewed
+74080,2017-04-25,2017Q2,no,1,PDF introduction permit list in 74080-8 p.4,reviewed
+74080,2018-04-11,2018Q2,no,1,PDF introduction permit list in 74080-8 p.4,reviewed
+74080,2020-11-12,2020Q4,no,1,PDF introduction permit list in 74080-8 p.4,reviewed
+74080,2021-05-13,2021Q2,no,2,PDF introduction permit list in 74080-8 p.4; PDF equipment original permit date in 74080-8,reviewed
+74080,2022-11-21,2022Q4,no,3,PDF supersedes sentence in 74080-8 p.1; PDF introduction permit list in 74080-8 p.4; PDF equipment original permit date in 74080-8,reviewed
+74080,2025-01-21,2025Q1,yes,3,DEQ list (74080-8); PDF introduction permit list in 74080-8 p.4; PDF equipment original permit date in 74080-8,DEQ list
+74081,2015-03-06,2015Q1,no,3,PDF supersedes sentence in 74081-4 p.3; PDF introduction permit list in 74081-4 p.4; PDF equipment original permit date in 74081-4,automatic
+74081,2024-07-08,2024Q3,yes,3,DEQ list (74081-4); PDF introduction permit list in 74081-4 p.4; PDF equipment original permit date in 74081-4,DEQ list
+74085,2015-09-01,2015Q3,no,1,PDF equipment original permit date in 74085-5,automatic
+74085,2018-03-29,2018Q1,no,1,PDF equipment original permit date in 74085-5,automatic
+74085,2021-03-10,2021Q1,no,2,PDF supersedes sentence in 74085-5 p.1; PDF equipment original permit date in 74085-5,automatic
+74085,2022-11-21,2022Q4,yes,2,DEQ list (74085-5); PDF equipment original permit date in 74085-5,DEQ list
+74086,2016-04-01,2016Q2,no,2,PDF supersedes sentence in 74086-3 p.1; PDF equipment original permit date in 74086-3,reviewed
+74086,2016-11-01,2016Q4,yes,2,DEQ list (74086-3); PDF equipment original permit date in 74086-3,DEQ list
+74094,2016-01-13,2016Q1,yes,2,DEQ list (74094-1); PDF equipment original permit date in 74094-1,DEQ list
+74107,2016-12-08,2016Q4,no,1,PDF equipment original permit date in 74107-6,automatic
+74107,2019-05-03,2019Q2,no,1,PDF equipment original permit date in 74107-6,automatic
+74107,2020-08-24,2020Q3,no,2,PDF supersedes sentence in 74107-6 p.1; PDF equipment original permit date in 74107-6,automatic
+74107,2021-07-26,2021Q3,yes,2,DEQ list (74107-6); PDF equipment original permit date in 74107-6,DEQ list
+74109,2016-10-13,2016Q4,yes,2,DEQ list (74109-2); PDF equipment original permit date in 74109-2,DEQ list
+74112,2016-12-22,2016Q4,no,1,PDF equipment original permit date in 74112-5,automatic
+74112,2019-06-03,2019Q2,no,1,PDF equipment original permit date in 74112-5,automatic
+74112,2024-10-16,2024Q4,yes,3,DEQ list (74112); PDF supersedes sentence in 74112-5 p.1; PDF equipment original permit date in 74112-5,DEQ list
+74112,2026-04-18,2026Q2,yes,2,DEQ list (74112-5); PDF equipment original permit date in 74112-5,DEQ list
+74114,2019-01-25,2019Q1,no,1,PDF supersedes sentence in 74114-3 p.1,automatic
+74114,2022-09-06,2022Q3,yes,2,DEQ list (74114-3); PDF equipment original permit date in 74114-3,DEQ list
+74115,2017-03-16,2017Q1,no,1,PDF equipment original permit date in 74115-4,automatic
+74115,2018-03-13,2018Q1,no,1,PDF equipment original permit date in 74115-4,automatic
+74115,2018-03-29,2018Q1,no,2,PDF supersedes sentence in 74115-4 p.3; PDF introduction permit list in 74115-4 p.4,automatic
+74115,2024-10-21,2024Q4,yes,3,DEQ list (74115-4); PDF introduction permit list in 74115-4 p.4; PDF equipment original permit date in 74115-4,DEQ list
+74118,2021-10-15,2021Q4,yes,1,DEQ list (74118-2),DEQ list
+74118,2026-04-27,2026Q2,yes,4,DEQ list (74118-3); PDF supersedes sentence in 74118-4 p.3; PDF introduction permit list in 74118-4 p.4; PDF equipment original permit date in 74118-4,DEQ list
+74118,2026-10-26,2026Q4,yes,3,DEQ list (74118-4); PDF introduction permit list in 74118-4 p.4; PDF equipment original permit date in 74118-4,DEQ list
+74120,2017-06-01,2017Q2,no,2,PDF introduction permit list in 74120-7 p.4; PDF equipment original permit date in 74120-7,automatic
+74120,2019-02-12,2019Q1,no,1,PDF introduction permit list in 74120-7 p.4,automatic
+74120,2020-03-27,2020Q1,no,1,PDF introduction permit list in 74120-7 p.4,automatic
+74120,2021-02-19,2021Q1,no,1,PDF introduction permit list in 74120-7 p.4,automatic
+74120,2022-11-17,2022Q4,no,2,PDF supersedes sentence in 74120-7 p.1; PDF introduction permit list in 74120-7 p.4,automatic
+74120,2025-07-11,2025Q3,yes,3,DEQ list (74120-7); PDF introduction permit list in 74120-7 p.4; PDF equipment original permit date in 74120-7,DEQ list
+74121,2017-07-27,2017Q3,no,3,PDF supersedes sentence in 74121-2 p.3; PDF introduction permit list in 74121-2 p.4; PDF equipment original permit date in 74121-2,automatic
+74121,2024-11-06,2024Q4,yes,2,DEQ list (74121-2); PDF introduction permit list in 74121-2 p.4,DEQ list
+74126,2021-06-14,2021Q2,no,2,PDF supersedes sentence in 74126-4 p.1; PDF equipment original permit date in 74126-4,automatic
+74126,2022-10-12,2022Q4,yes,2,DEQ list (74126-4); PDF equipment original permit date in 74126-4,DEQ list
+74127,2017-10-13,2017Q4,no,2,PDF introduction permit list in 74127-3 p.4; PDF equipment original permit date in 74127-3,reviewed
+74127,2021-10-06,2021Q4,yes,4,DEQ list (74127); PDF supersedes sentence in 74127-3 p.1; PDF introduction permit list in 74127-3 p.4; PDF equipment original permit date in 74127-3,DEQ list
+74127,2026-01-20,2026Q1,yes,3,DEQ list (74127-3); PDF introduction permit list in 74127-3 p.4; PDF equipment original permit date in 74127-3,DEQ list
+74129,2019-02-21,2019Q1,no,1,PDF equipment original permit date in 74129-3,automatic
+74129,2021-01-28,2021Q1,no,1,PDF supersedes sentence in 74129-3 p.1,automatic
+74129,2021-06-28,2021Q2,yes,2,DEQ list (74129-3); PDF equipment original permit date in 74129-3,DEQ list
+74130,2018-03-02,2018Q1,no,2,PDF supersedes sentence in 74130-2 p.3; PDF equipment original permit date in 74130-2,automatic
+74130,2022-03-03,2022Q1,yes,2,DEQ list (74130-2); PDF equipment original permit date in 74130-2,DEQ list
+74141,2018-03-09,2018Q1,no,1,PDF introduction permit list in 74141-3 p.4,automatic
+74141,2022-08-25,2022Q3,no,2,PDF supersedes sentence in 74141-3 p.1; PDF introduction permit list in 74141-3 p.4,automatic
+74141,2025-06-10,2025Q2,yes,3,DEQ list (74141-3); PDF introduction permit list in 74141-3 p.4; PDF equipment original permit date in 74141-3,DEQ list
+74147,2005-12-21,2005Q4,no,2,PDF supersedes sentence in 74147-1 p.1; PDF equipment original permit date in 74147-1,automatic
+74147,2020-02-26,2020Q1,yes,2,DEQ list (74147-1); PDF equipment original permit date in 74147-1,DEQ list
+74150,2018-04-24,2018Q2,no,2,PDF introduction permit list in 74150-3 p.4; PDF equipment original permit date in 74150-3,automatic
+74150,2024-08-27,2024Q3,yes,4,DEQ list (74150-2); PDF supersedes sentence in 74150-3 p.1; PDF introduction permit list in 74150-3 p.4; PDF equipment original permit date in 74150-3,DEQ list
+74150,2026-07-29,2026Q3,yes,2,DEQ list (74150-3); PDF introduction permit list in 74150-3 p.4,DEQ list
+74152,2021-05-04,2021Q2,no,1,PDF equipment original permit date in 74152-5,automatic
+74152,2021-12-03,2021Q4,no,2,PDF supersedes sentence in 74152-5 p.1; PDF introduction permit list in 74152-5 p.4,automatic
+74152,2024-01-30,2024Q1,yes,3,DEQ list (74152-5); PDF introduction permit list in 74152-5 p.4; PDF equipment original permit date in 74152-5,DEQ list
+74153,2018-04-18,2018Q2,no,2,PDF introduction permit list in 74153-3 p.4; PDF equipment original permit date in 74153-3,automatic
+74153,2021-02-09,2021Q1,no,3,PDF supersedes sentence in 74153-3 p.1; PDF introduction permit list in 74153-3 p.4; PDF equipment original permit date in 74153-3,automatic
+74153,2024-06-21,2024Q2,yes,3,DEQ list (74153-3); PDF introduction permit list in 74153-3 p.4; PDF equipment original permit date in 74153-3,DEQ list
+74154,1995-04-20,1995Q2,no,1,PDF equipment original permit date in 74154-5,automatic
+74154,2002-07-01,2002Q3,no,1,PDF equipment original permit date in 74154-5,automatic
+74154,2023-02-21,2023Q1,yes,4,DEQ list (74154); PDF supersedes sentence in 74154-5 p.1; PDF introduction permit list in 74154-5 p.4; PDF equipment original permit date in 74154-5,DEQ list
+74154,2026-03-02,2026Q1,yes,3,DEQ list (74154-5); PDF introduction permit list in 74154-5 p.4; PDF equipment original permit date in 74154-5,DEQ list
+74155,2023-09-15,2023Q3,no,1,PDF supersedes sentence in 74155-4 p.1,automatic
+74155,2025-02-12,2025Q1,yes,2,DEQ list (74155-4); PDF equipment original permit date in 74155-4,DEQ list
+74156,2018-11-08,2018Q4,yes,1,DEQ list (74156-1),DEQ list
+74160,2018-09-12,2018Q3,no,1,PDF introduction permit list in 74160-3 p.4,automatic
+74160,2023-01-20,2023Q1,yes,3,DEQ list (74160); PDF supersedes sentence in 74160-3 p.1; PDF introduction permit list in 74160-3 p.4,DEQ list
+74160,2025-11-21,2025Q4,yes,3,DEQ list (74160-3); PDF introduction permit list in 74160-3 p.4; PDF equipment original permit date in 74160-3,DEQ list
+74161,2018-12-07,2018Q4,no,1,PDF introduction permit list in 74161-5 p.4,automatic
+74161,2021-04-26,2021Q2,no,1,PDF introduction permit list in 74161-5 p.4,automatic
+74161,2022-11-14,2022Q4,no,1,PDF introduction permit list in 74161-5 p.4,automatic
+74161,2024-10-01,2024Q4,yes,3,DEQ list (74161); PDF supersedes sentence in 74161-5 p.1; PDF introduction permit list in 74161-5 p.4,DEQ list
+74161,2026-03-26,2026Q1,yes,3,DEQ list (74161-5); PDF introduction permit list in 74161-5 p.4; PDF equipment original permit date in 74161-5,DEQ list
+74162,2018-10-25,2018Q4,no,1,PDF equipment original permit date in 74162-5,automatic
+74162,2019-05-06,2019Q2,no,1,PDF equipment original permit date in 74162-5,automatic
+74162,2020-03-24,2020Q1,no,1,PDF equipment original permit date in 74162-5,automatic
+74162,2022-01-19,2022Q1,no,2,PDF supersedes sentence in 74162-5 p.1; PDF equipment original permit date in 74162-5,automatic
+74162,2022-04-20,2022Q2,yes,2,DEQ list (74162-5); PDF equipment original permit date in 74162-5,DEQ list
+74163,2020-11-13,2020Q4,no,1,PDF equipment original permit date in 74163-9,automatic
+74163,2024-01-03,2024Q1,no,1,PDF supersedes sentence in 74163-9 p.1,automatic
+74163,2025-04-30,2025Q2,yes,2,DEQ list (74163-9); PDF equipment original permit date in 74163-9,DEQ list
+74164,2020-02-21,2020Q1,no,1,PDF supersedes sentence in 74164-3 p.1,automatic
+74164,2022-10-03,2022Q4,yes,2,DEQ list (74164-3); PDF equipment original permit date in 74164-3,DEQ list
+74167,2019-04-10,2019Q2,no,1,PDF equipment original permit date in 74167-5,automatic
+74167,2020-04-15,2020Q2,no,1,PDF equipment original permit date in 74167-5,automatic
+74167,2022-06-17,2022Q2,no,2,PDF supersedes sentence in 74167-5 p.1; PDF equipment original permit date in 74167-5,automatic
+74167,2022-08-05,2022Q3,yes,2,DEQ list (74167-5); PDF equipment original permit date in 74167-5,DEQ list
+74169,2019-05-17,2019Q2,no,2,PDF supersedes sentence in 74169-2 p.1; PDF equipment original permit date in 74169-2,automatic
+74169,2022-07-18,2022Q3,yes,2,DEQ list (74169-2); PDF equipment original permit date in 74169-2,DEQ list
+74170,2019-07-03,2019Q3,no,2,PDF introduction permit list in 74170-3 p.4; PDF equipment original permit date in 74170-3,automatic
+74170,2022-03-07,2022Q1,no,1,PDF introduction permit list in 74170-3 p.4,automatic
+74170,2025-08-08,2025Q3,yes,3,DEQ list (74170-3); PDF introduction permit list in 74170-3 p.4; PDF equipment original permit date in 74170-3,DEQ list
+74171,2019-08-23,2019Q3,no,2,PDF introduction permit list in 74171-4 p.4; PDF equipment original permit date in 74171-4,automatic
+74171,2020-08-27,2020Q3,no,2,PDF introduction permit list in 74171-4 p.4; PDF equipment original permit date in 74171-4,automatic
+74171,2023-01-27,2023Q1,yes,4,DEQ list (74171-3); PDF supersedes sentence in 74171-4 p.1; PDF introduction permit list in 74171-4 p.4; PDF equipment original permit date in 74171-4,DEQ list
+74171,2026-03-30,2026Q1,yes,3,DEQ list (74171-4); PDF introduction permit list in 74171-4 p.4; PDF equipment original permit date in 74171-4,DEQ list
+74172,2019-10-03,2019Q4,no,2,PDF supersedes sentence in 74172-3 p.1; PDF equipment original permit date in 74172-3,automatic
+74172,2022-12-06,2022Q4,yes,2,DEQ list (74172-3); PDF equipment original permit date in 74172-3,DEQ list
+74173,2019-11-05,2019Q4,no,1,PDF introduction permit list in 74173-6 p.4,automatic
+74173,2021-06-03,2021Q2,no,2,PDF introduction permit list in 74173-6 p.4; PDF equipment original permit date in 74173-6,automatic
+74173,2022-12-19,2022Q4,no,1,PDF introduction permit list in 74173-6 p.4,automatic
+74173,2023-03-15,2023Q1,no,1,PDF introduction permit list in 74173-6 p.4,automatic
+74173,2024-11-19,2024Q4,yes,3,DEQ list (74173); PDF supersedes sentence in 74173-6 p.1; PDF introduction permit list in 74173-6 p.4,DEQ list
+74173,2025-11-06,2025Q4,yes,3,DEQ list (74173-6); PDF introduction permit list in 74173-6 p.4; PDF equipment original permit date in 74173-6,DEQ list
+74174,2019-08-09,2019Q3,yes,2,DEQ list (74174-1); PDF equipment original permit date in 74174-1,DEQ list
+74181,2020-03-19,2020Q1,yes,2,DEQ list (74181-1); PDF equipment original permit date in 74181-1,DEQ list
+74184,2020-03-19,2020Q1,no,1,PDF equipment original permit date in 74184-4,automatic
+74184,2020-10-09,2020Q4,no,1,PDF equipment original permit date in 74184-4,automatic
+74184,2022-03-15,2022Q1,no,2,PDF supersedes sentence in 74184-4 p.1; PDF equipment original permit date in 74184-4,automatic
+74184,2022-08-01,2022Q3,yes,2,DEQ list (74184-4); PDF equipment original permit date in 74184-4,DEQ list
+74189,2020-04-09,2020Q2,no,1,PDF introduction permit list in 74189-5 p.4,automatic
+74189,2021-05-25,2021Q2,no,2,PDF introduction permit list in 74189-5 p.4; PDF equipment original permit date in 74189-5,automatic
+74189,2023-02-17,2023Q1,no,2,PDF introduction permit list in 74189-5 p.4; PDF equipment original permit date in 74189-5,automatic
+74189,2024-12-18,2024Q4,yes,4,DEQ list (74189); PDF supersedes sentence in 74189-5 p.1; PDF introduction permit list in 74189-5 p.4; PDF equipment original permit date in 74189-5,DEQ list
+74189,2025-10-17,2025Q4,yes,3,DEQ list (74189-5); PDF introduction permit list in 74189-5 p.4; PDF equipment original permit date in 74189-5,DEQ list
+74190,2020-02-19,2020Q1,no,1,PDF supersedes sentence in 74190-2 p.1,automatic
+74190,2020-07-16,2020Q3,yes,2,DEQ list (74190-2); PDF equipment original permit date in 74190-2,DEQ list
+74197,2021-07-22,2021Q3,no,2,PDF supersedes sentence in 74197-3 p.1; PDF equipment original permit date in 74197-3,automatic
+74197,2022-02-04,2022Q1,yes,1,DEQ list (74197-3),DEQ list
+74198,2002-06-25,2002Q2,no,1,PDF permit history table in 74198-3 p.4,automatic
+74198,2007-04-04,2007Q2,no,1,PDF permit history table in 74198-3 p.4,automatic
+74198,2010-03-15,2010Q1,no,1,PDF permit history table in 74198-3 p.4,automatic
+74198,2013-06-12,2013Q2,no,1,PDF permit history table in 74198-3 p.4,automatic
+74198,2013-10-29,2013Q4,no,1,PDF permit history table in 74198-3 p.4,automatic
+74198,2014-06-27,2014Q2,no,1,PDF permit history table in 74198-3 p.4,automatic
+74198,2015-05-13,2015Q2,no,1,PDF permit history table in 74198-3 p.4,automatic
+74198,2015-10-05,2015Q4,no,1,PDF permit history table in 74198-3 p.4,automatic
+74198,2016-04-06,2016Q2,no,1,PDF permit history table in 74198-3 p.4,automatic
+74198,2016-08-25,2016Q3,no,1,PDF permit history table in 74198-3 p.4,automatic
+74198,2019-04-10,2019Q2,no,1,PDF permit history table in 74198-3 p.4,automatic
+74198,2020-08-21,2020Q3,no,1,PDF permit history table in 74198-3 p.4,automatic
+74198,2020-12-16,2020Q4,no,1,PDF supersedes sentence in 74198-3 p.1,automatic
+74198,2024-07-16,2024Q3,yes,3,DEQ list (74198-3); PDF equipment original permit date in 74198-3; PDF permit history table in 74198-3 p.4,DEQ list
+74201,2002-06-25,2002Q2,no,1,PDF permit history table in 74201-4 p.4,automatic
+74201,2007-04-04,2007Q2,no,1,PDF permit history table in 74201-4 p.4,automatic
+74201,2010-03-15,2010Q1,no,1,PDF permit history table in 74201-4 p.4,automatic
+74201,2013-06-12,2013Q2,no,1,PDF permit history table in 74201-4 p.4,automatic
+74201,2013-10-29,2013Q4,no,1,PDF permit history table in 74201-4 p.4,automatic
+74201,2014-06-27,2014Q2,no,1,PDF permit history table in 74201-4 p.4,automatic
+74201,2015-05-13,2015Q2,no,1,PDF permit history table in 74201-4 p.4,automatic
+74201,2015-10-05,2015Q4,no,1,PDF permit history table in 74201-4 p.4,automatic
+74201,2016-04-06,2016Q2,no,1,PDF permit history table in 74201-4 p.4,automatic
+74201,2016-08-25,2016Q3,no,1,PDF permit history table in 74201-4 p.4,automatic
+74201,2017-03-30,2017Q1,no,1,PDF permit history table in 74201-4 p.4,automatic
+74201,2019-04-10,2019Q2,no,2,PDF supersedes sentence in 74201-4 p.1; PDF permit history table in 74201-4 p.4,automatic
+74201,2020-05-19,2020Q2,no,1,PDF permit history table in 74201-4 p.4,automatic
+74201,2021-02-03,2021Q1,no,1,PDF permit history table in 74201-4 p.4,automatic
+74201,2023-02-08,2023Q1,yes,3,DEQ list (74201-4); PDF equipment original permit date in 74201-4; PDF permit history table in 74201-4 p.4,DEQ list
+74205,2021-01-27,2021Q1,no,2,PDF introduction permit list in 74205-4 p.4; PDF equipment original permit date in 74205-4,automatic
+74205,2022-06-02,2022Q2,no,2,PDF introduction permit list in 74205-4 p.4; PDF equipment original permit date in 74205-4,automatic
+74205,2024-11-15,2024Q4,yes,3,DEQ list (74205-3); PDF supersedes sentence in 74205-4 p.1; PDF introduction permit list in 74205-4 p.4,DEQ list
+74205,2026-06-16,2026Q2,yes,3,DEQ list (74205-4); PDF introduction permit list in 74205-4 p.4; PDF equipment original permit date in 74205-4,DEQ list
+74207,2020-09-01,2020Q3,no,1,PDF introduction permit list in 74207-3 p.4,reviewed
+74207,2021-04-26,2021Q2,no,1,PDF supersedes sentence in 74207-3 p.1,automatic
+74207,2021-04-28,2021Q2,no,3,PDF supersedes sentence in 74207-3 p.1; PDF introduction permit list in 74207-3 p.4; PDF equipment original permit date in 74207-3,reviewed
+74207,2024-07-16,2024Q3,yes,3,DEQ list (74207-3); PDF introduction permit list in 74207-3 p.4; PDF equipment original permit date in 74207-3,DEQ list
+74212,2023-03-23,2023Q1,no,2,PDF introduction permit list in 74212-3 p.4; PDF equipment original permit date in 74212-3,automatic
+74212,2024-10-31,2024Q4,yes,3,DEQ list (74212); PDF supersedes sentence in 74212-3 p.1; PDF introduction permit list in 74212-3 p.4,DEQ list
+74212,2025-10-10,2025Q4,yes,3,DEQ list (74212-3); PDF introduction permit list in 74212-3 p.4; PDF equipment original permit date in 74212-3,DEQ list
+74214,2021-05-25,2021Q2,no,1,PDF equipment original permit date in 74214-3,automatic
+74214,2022-11-10,2022Q4,no,2,PDF supersedes sentence in 74214-3 p.1; PDF introduction permit list in 74214-3 p.4,automatic
+74214,2024-07-09,2024Q3,yes,3,DEQ list (74214-3); PDF introduction permit list in 74214-3 p.4; PDF equipment original permit date in 74214-3,DEQ list
+74216,2021-09-08,2021Q3,no,1,PDF equipment original permit date in 74216-4,automatic
+74216,2023-04-11,2023Q2,no,3,PDF supersedes sentence in 74216-4 p.3; PDF introduction permit list in 74216-4 p.4; PDF equipment original permit date in 74216-4,automatic
+74216,2024-02-27,2024Q1,yes,3,DEQ list (74216-4); PDF introduction permit list in 74216-4 p.4; PDF equipment original permit date in 74216-4,DEQ list
+74220,2020-06-26,2020Q2,no,2,PDF introduction permit list in 74220-4 p.4; PDF equipment original permit date in 74220-4,automatic
+74220,2021-12-21,2021Q4,no,2,PDF introduction permit list in 74220-4 p.4; PDF equipment original permit date in 74220-4,automatic
+74220,2023-09-14,2023Q3,no,2,PDF introduction permit list in 74220-4 p.4; PDF equipment original permit date in 74220-4,automatic
+74220,2024-08-16,2024Q3,no,3,PDF supersedes sentence in 74220-4 p.3; PDF introduction permit list in 74220-4 p.4; PDF equipment original permit date in 74220-4,automatic
+74220,2025-03-07,2025Q1,yes,3,DEQ list (74220-4); PDF introduction permit list in 74220-4 p.4; PDF equipment original permit date in 74220-4,DEQ list
+74221,2022-01-20,2022Q1,no,1,PDF introduction permit list in 74221-4 p.4,automatic
+74221,2023-02-08,2023Q1,no,1,PDF introduction permit list in 74221-4 p.4,automatic
+74221,2023-05-09,2023Q2,no,2,PDF supersedes sentence in 74221-4 p.1; PDF introduction permit list in 74221-4 p.4,automatic
+74221,2025-07-21,2025Q3,yes,3,DEQ list (74221-4); PDF introduction permit list in 74221-4 p.4; PDF equipment original permit date in 74221-4,DEQ list
+74224,2022-11-14,2022Q4,no,1,PDF supersedes sentence in 74224-3 p.1,automatic
+74224,2023-10-16,2023Q4,yes,2,DEQ list (74224-3); PDF equipment original permit date in 74224-3,DEQ list
+74227,2021-12-15,2021Q4,no,2,PDF supersedes sentence in 74227-2 p.1; PDF introduction permit list in 74227-2 p.4,automatic
+74227,2024-06-21,2024Q2,yes,3,DEQ list (74227-2); PDF introduction permit list in 74227-2 p.4; PDF equipment original permit date in 74227-2,DEQ list
+74232,2022-06-02,2022Q2,no,3,PDF supersedes sentence in 74232-2 p.1; PDF introduction permit list in 74232-2 p.4; PDF equipment original permit date in 74232-2,automatic
+74232,2024-08-05,2024Q3,yes,3,DEQ list (74232-2); PDF introduction permit list in 74232-2 p.4; PDF equipment original permit date in 74232-2,DEQ list
+74234,2023-05-19,2023Q2,yes,2,DEQ list (74234); PDF equipment original permit date in 74234-2,DEQ list
+74234,2025-10-31,2025Q4,yes,3,DEQ list (74234-2); PDF introduction permit list in 74234-2 p.4; PDF equipment original permit date in 74234-2,DEQ list
+74235,2022-11-21,2022Q4,no,2,PDF supersedes sentence in 74235-2 p.1; PDF introduction permit list in 74235-2 p.4,automatic
+74235,2025-07-23,2025Q3,yes,3,DEQ list (74235-2); PDF introduction permit list in 74235-2 p.4; PDF equipment original permit date in 74235-2,DEQ list
+74236,2024-08-05,2024Q3,yes,2,DEQ list (74236-1); PDF equipment original permit date in 74236-1,DEQ list
+74237,2024-01-17,2024Q1,yes,2,DEQ list (74237-1); PDF equipment original permit date in 74237-1,DEQ list
+74239,2022-09-09,2022Q3,yes,2,DEQ list (74239-1); PDF supersedes sentence in 74239-2 p.1,DEQ list
+74239,2026-07-29,2026Q3,yes,2,DEQ list (74239-2); PDF equipment original permit date in 74239-2,DEQ list
+74240,2023-04-27,2023Q2,no,3,PDF supersedes sentence in 74240-3 p.1; PDF introduction permit list in 74240-3 p.4; PDF equipment original permit date in 74240-3,automatic
+74240,2024-03-08,2024Q1,yes,3,DEQ list (74240-3); PDF introduction permit list in 74240-3 p.4; PDF equipment original permit date in 74240-3,DEQ list
+74241,2022-11-17,2022Q4,no,1,PDF introduction permit list in 74241-4 p.4,automatic
+74241,2024-10-07,2024Q4,yes,2,DEQ list (74241); PDF introduction permit list in 74241-4 p.4,DEQ list
+74241,2025-11-21,2025Q4,yes,3,DEQ list (74241-3); PDF supersedes sentence in 74241-4 p.3; PDF introduction permit list in 74241-4 p.4,DEQ list
+74241,2026-07-29,2026Q3,yes,3,DEQ list (74241-4); PDF introduction permit list in 74241-4 p.4; PDF equipment original permit date in 74241-4,DEQ list
+74242,2023-04-07,2023Q2,no,2,PDF supersedes sentence in 74242-2 p.3; PDF equipment original permit date in 74242-2,automatic
+74242,2023-09-15,2023Q3,yes,1,DEQ list (74242-2),DEQ list
+74244,2022-12-12,2022Q4,no,2,PDF supersedes sentence in 74244-2 p.1; PDF introduction permit list in 74244-2 p.4,automatic
+74244,2024-08-27,2024Q3,yes,2,DEQ list (74244-2); PDF introduction permit list in 74244-2 p.4,DEQ list
+74246,2022-12-06,2022Q4,yes,3,DEQ list (74246); PDF supersedes sentence in 74246-2 p.3; PDF introduction permit list in 74246-2 p.4,DEQ list
+74246,2025-02-24,2025Q1,yes,2,DEQ list (74246-2); PDF introduction permit list in 74246-2 p.4,DEQ list
+74247,2023-01-06,2023Q1,yes,2,DEQ list (74247-1); PDF equipment original permit date in 74247-1,DEQ list
+74250,2023-03-30,2023Q1,no,3,PDF supersedes sentence in 74250-2 p.1; PDF introduction permit list in 74250-2 p.4; PDF equipment original permit date in 74250-2,automatic
+74250,2025-06-24,2025Q2,yes,3,DEQ list (74250-2); PDF introduction permit list in 74250-2 p.4; PDF equipment original permit date in 74250-2,DEQ list
+74252,2023-06-08,2023Q2,yes,4,DEQ list (74252); PDF supersedes sentence in 74252-2 p.1; PDF introduction permit list in 74252-2 p.4; PDF equipment original permit date in 74252-2,DEQ list
+74252,2026-04-06,2026Q2,yes,2,DEQ list (74252-2); PDF introduction permit list in 74252-2 p.4,DEQ list
+74260,2023-11-03,2023Q4,yes,3,DEQ list (74260); PDF supersedes sentence in 74260-2 p.1; PDF introduction permit list in 74260-2 p.4,DEQ list
+74260,2026-04-03,2026Q2,yes,3,DEQ list (74260-2); PDF introduction permit list in 74260-2 p.4; PDF equipment original permit date in 74260-2,DEQ list
+74262,2023-10-06,2023Q4,no,1,PDF introduction permit list in 74262-4 p.4,automatic
+74262,2024-09-20,2024Q3,no,2,PDF supersedes sentence in 74262-4 p.1; PDF introduction permit list in 74262-4 p.4,automatic
+74262,2025-08-29,2025Q3,yes,3,DEQ list (74262-3); PDF supersedes sentence in 74262-4 p.1; PDF introduction permit list in 74262-4 p.4,DEQ list
+74262,2026-06-24,2026Q2,yes,3,DEQ list (74262-4); PDF introduction permit list in 74262-4 p.4; PDF equipment original permit date in 74262-4,DEQ list
+74264,2023-10-12,2023Q4,no,1,PDF supersedes sentence in 74264-2 p.1,automatic
+74264,2024-09-20,2024Q3,yes,2,DEQ list (74264-2); PDF equipment original permit date in 74264-2,DEQ list
+74265,2023-09-28,2023Q3,no,1,PDF introduction permit list in 74265-3 p.4,automatic
+74265,2024-10-22,2024Q4,yes,3,DEQ list (74265-2); PDF supersedes sentence in 74265-3 p.3; PDF introduction permit list in 74265-3 p.4,DEQ list
+74265,2026-08-13,2026Q3,yes,3,DEQ list (74265-3); PDF introduction permit list in 74265-3 p.4; PDF equipment original permit date in 74265-3,DEQ list
+74269,2024-06-18,2024Q2,yes,2,DEQ list (74269); PDF introduction permit list in 74269-2 p.4,DEQ list
+74269,2026-02-11,2026Q1,yes,3,DEQ list (74269-2); PDF introduction permit list in 74269-2 p.4; PDF equipment original permit date in 74269-2,DEQ list
+74270,2023-10-25,2023Q4,yes,2,DEQ list (74270-1); PDF equipment original permit date in 74270-1,DEQ list
+74272,2023-10-25,2023Q4,yes,2,DEQ list (74272-1); PDF equipment original permit date in 74272-1,DEQ list
+74273,2023-12-19,2023Q4,yes,1,DEQ list (74273-1),DEQ list
+74274,2023-12-27,2023Q4,yes,2,DEQ list (74274-1); PDF equipment original permit date in 74274-1,DEQ list
+74276,2023-11-13,2023Q4,yes,2,DEQ list (74276-1); PDF equipment original permit date in 74276-1,DEQ list
+74277,2023-10-31,2023Q4,no,2,PDF supersedes sentence in 74277-2 p.1; PDF introduction permit list in 74277-2 p.4,automatic
+74277,2025-08-21,2025Q3,yes,2,DEQ list (74277-2); PDF equipment original permit date in 74277-2,DEQ list
+74278,2023-10-31,2023Q4,yes,2,DEQ list (74278-1); PDF equipment original permit date in 74278-1,DEQ list
+74284,2024-03-27,2024Q1,yes,4,DEQ list (74284); PDF supersedes sentence in 74284-2 p.1; PDF introduction permit list in 74284-2 p.4; PDF equipment original permit date in 74284-2,DEQ list
+74284,2026-01-05,2026Q1,yes,3,DEQ list (74284-2); PDF introduction permit list in 74284-2 p.4; PDF equipment original permit date in 74284-2,DEQ list
+74287,2024-10-15,2024Q4,yes,2,DEQ list (74287-1); PDF equipment original permit date in 74287-1,DEQ list
+74288,2024-10-30,2024Q4,yes,3,DEQ list (74288-1); PDF supersedes sentence in 74288-2 p.1; PDF introduction permit list in 74288-2 p.4,DEQ list
+74288,2026-06-01,2026Q2,yes,3,DEQ list (74288-2); PDF introduction permit list in 74288-2 p.4; PDF equipment original permit date in 74288-2,DEQ list
+74290,2024-11-01,2024Q4,yes,2,DEQ list (74290-1); PDF equipment original permit date in 74290-1,DEQ list
+74296,2026-01-20,2026Q1,yes,3,DEQ list (74296-1); PDF introduction permit list in 74296-1 p.4; PDF equipment original permit date in 74296-1,DEQ list
+74299,2025-05-22,2025Q2,yes,4,DEQ list (74299); PDF supersedes sentence in 74299-2 p.1; PDF introduction permit list in 74299-2 p.4; PDF equipment original permit date in 74299-2,DEQ list
+74299,2026-02-20,2026Q1,yes,2,DEQ list (74299-2); PDF equipment original permit date in 74299-2,DEQ list
+74300,2025-03-12,2025Q1,yes,2,DEQ list (74300-1); PDF introduction permit list in 74300-1 p.4,DEQ list
+74301,2025-03-12,2025Q1,yes,2,DEQ list (74301-1); PDF introduction permit list in 74301-1 p.4,DEQ list
+74302,2026-07-15,2026Q3,yes,3,DEQ list (74302-1); PDF introduction permit list in 74302-1 p.4; PDF equipment original permit date in 74302-1,DEQ list
+74306,2025-03-24,2025Q1,yes,3,DEQ list (74306); PDF introduction permit list in 74306-2 p.4; PDF equipment original permit date in 74306-2,DEQ list
+74306,2025-09-18,2025Q3,yes,3,DEQ list (74306-2); PDF introduction permit list in 74306-2 p.4; PDF equipment original permit date in 74306-2,DEQ list
+74308,2026-03-23,2026Q1,yes,2,DEQ list (74308-1); PDF introduction permit list in 74308-1 p.4,DEQ list
+74309,2025-03-27,2025Q1,yes,3,DEQ list (74309-1); PDF introduction permit list in 74309-1 p.4; PDF equipment original permit date in 74309-1,DEQ list
+74315,2025-04-15,2025Q2,yes,3,DEQ list (74315-1); PDF introduction permit list in 74315-1 p.4; PDF equipment original permit date in 74315-1,DEQ list
+74317,2025-08-28,2025Q3,yes,3,DEQ list (74317-1); PDF introduction permit list in 74317-1 p.4; PDF equipment original permit date in 74317-1,DEQ list
+74321,2026-01-28,2026Q1,yes,4,DEQ list (74321-1); PDF supersedes sentence in 74321-2 p.3; PDF introduction permit list in 74321-2 p.4; PDF equipment original permit date in 74321-2,DEQ list
+74321,2026-09-28,2026Q3,yes,3,DEQ list (74321-2); PDF introduction permit list in 74321-2 p.4; PDF equipment original permit date in 74321-2,DEQ list
+74323,2025-09-10,2025Q3,yes,3,DEQ list (74323); PDF introduction permit list in 74323-2 p.4; PDF equipment original permit date in 74323-2,DEQ list
+74323,2026-03-16,2026Q1,yes,3,DEQ list (74323-2); PDF introduction permit list in 74323-2 p.4; PDF equipment original permit date in 74323-2,DEQ list
+74329,2026-03-26,2026Q1,yes,3,DEQ list (74329-2); PDF introduction permit list in 74329-2 p.4; PDF equipment original permit date in 74329-2,DEQ list
+74331,2026-03-04,2026Q1,yes,1,DEQ list (74331-1),DEQ list
+74332,2026-01-30,2026Q1,yes,3,DEQ list (74332-1); PDF supersedes sentence in 74332-2 p.1; PDF introduction permit list in 74332-2 p.4,DEQ list
+74332,2026-07-31,2026Q3,yes,2,DEQ list (74332-2); PDF introduction permit list in 74332-2 p.4,DEQ list
+74333,2026-03-26,2026Q1,yes,3,DEQ list (74333-1); PDF introduction permit list in 74333-1 p.4; PDF equipment original permit date in 74333-1,DEQ list
+74335,2026-03-20,2026Q1,yes,2,DEQ list (74335-1); PDF introduction permit list in 74335-1 p.4,DEQ list
+74336,2026-05-22,2026Q2,yes,2,DEQ list (74336-1); PDF introduction permit list in 74336-1 p.4,DEQ list
+74337,2026-03-20,2026Q1,yes,3,DEQ list (74337-1); PDF introduction permit list in 74337-1 p.4; PDF equipment original permit date in 74337-1,DEQ list
+74338,2026-05-12,2026Q2,yes,3,DEQ list (74338-1); PDF introduction permit list in 74338-1 p.4; PDF equipment original permit date in 74338-1,DEQ list
+74341,2026-07-02,2026Q3,yes,3,DEQ list (74341-1); PDF introduction permit list in 74341-1 p.5; PDF equipment original permit date in 74341-1,DEQ list
+74342,2026-06-12,2026Q2,yes,4,DEQ list (74342-1); PDF supersedes sentence in 74342-2 p.3; PDF introduction permit list in 74342-2 p.4; PDF equipment original permit date in 74342-2,DEQ list
+74342,2026-09-29,2026Q3,yes,3,DEQ list (74342-2); PDF introduction permit list in 74342-2 p.4; PDF equipment original permit date in 74342-2,DEQ list
+74348,2026-08-05,2026Q3,yes,2,DEQ list (74348-1); PDF introduction permit list in 74348-1 p.4,DEQ list
+74349,2026-07-29,2026Q3,yes,2,DEQ list (74349-1); PDF introduction permit list in 74349-1 p.4,DEQ list
+80941,2019-07-11,2019Q3,yes,1,DEQ list (80941),DEQ list
+80941,2025-02-20,2025Q1,no,1,PDF equipment original permit date in 80941-6,automatic
+80941,2025-10-02,2025Q4,yes,1,DEQ list (80941-6),DEQ list
+81609,2008-09-04,2008Q3,no,1,PDF supersedes sentence in 81609-5,reviewed
+81609,2010-06-18,2010Q2,no,1,PDF supersedes sentence in 81609-5,reviewed
+81609,2010-09-01,2010Q3,no,1,PDF supersedes sentence in 81609-5,reviewed
+81609,2013-10-24,2013Q4,yes,1,DEQ list (81609-5),DEQ list

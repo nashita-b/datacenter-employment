@@ -1,0 +1,23 @@
+# Mac / Windows clutter
+.DS_Store
+__MACOSX/
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Excel / Word lock files left while a file is open
+~$*
+.~lock.*
+
+# Backups the scripts make before rewriting a manual file (git keeps the history instead)
+*_backup_*.csv
+
+# Large downloads: keep out of git, say in your folder's README how to get them
+*.zip
+**/large/
