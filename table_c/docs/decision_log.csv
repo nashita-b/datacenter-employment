@@ -1,0 +1,16 @@
+area,rule,reason
+Geography,Use the 2025 Gazetteer Virginia county-equivalent FIPS universe,Keep one consistent set of 133 localities
+Region,Use Northern Virginia for 51013 51059 51061 51107 51153 51600 51610 51683 51685 only,Matches the Part C workbook regional definition
+Permits,Sum flows and use Q4 cumulative counts,Distinguish approvals during the year from sites to date
+Host,First positive permits_all during 2005–2025,Use observable approvals and keep the original source flag for audit
+Caroline County,Keep 51033 and flag a positive source flag with zero approvals,Exclude from first-permit cohorts until resolved
+Reference year,Set to first permit year minus one and leave blank without a first permit,Use pre-permit characteristics
+ACS,Use the five-year survey-ending vintage matching the reference or panel year,Describe local conditions retrospectively
+ACS coverage,Use 2010–2025 permit cohorts for ACS comparisons,Earliest bundled vintage is 2009
+Education,Divide bachelor or higher by all adults age 25+ using the available ACS table,Express attainment in percent
+Density,Divide ACS population by 2025 Gazetteer land square miles,Common land-area denominator for matched geography
+Bedford city,Exclude historic Bedford city 51515 from final outputs,Outside current Gazetteer universe
+Bedford County,Blank all 2009–2013 ACS metrics in final outputs,Historic boundaries mismatch the current geography
+RUCC,Use the latest edition at or before the feature year and codes 0–3 as metro,Retain edition-specific classifications including 1993 code 0
+QCEW level,Use annual average employment for private ownership code 5,Scope employment consistently across industries
+QCEW growth,Average three annual percent changes from four values immediately before the feature year,Preserve gaps due to suppression or missing denominators
