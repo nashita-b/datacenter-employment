@@ -1,0 +1,10 @@
+step,key,input_rows,matched,unmatched,output_rows,notes
+Gazetteer base,fips,133,133,0,133,2025 Gazetteer.
+Expand candidate years,fips + 2001–2025,133,,,3325,Includes early profile years.
+ACS and Gazetteer,fips + ACS vintage,3325,2128,1197,3325,Five Bedford city rows outside current geography. Bedford County ACS measures blank for 2009–2013.
+USDA RUCC,fips + latest edition <= year,3325,3325,0,3325,Six historical city-edition keys outside current geography.
+BLS QCEW,fips + year,3325,3325,0,3325,Employment lookup keys include explicitly blank industry values. Suppression is tracked in employment.csv.
+Annualize Table A,fips + year,11172,,,2793,Sum flows and use Q4 cumulative counts.
+Join annual Table A to annual profiles,fips + year,2793,2793,0,2793,A matching year can have blank source values.
+Attach permit and site totals,fips,133,133,0,133,1 discrepancy or discrepancies in flag_differences.csv.
+Select host profile year,fips + (first_permit_year - 1),19,19,0,133,11 hosts have usable ACS data. 114 localities have no assigned baseline.
