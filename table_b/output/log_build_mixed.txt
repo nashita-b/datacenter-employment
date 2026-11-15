@@ -1,0 +1,90 @@
+STEP 1: find zips
+  annual zips found:    [2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+  quarterly zips found: [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+
+STEP 2: read Virginia files (this can take a few minutes)
+  2005_annual_by_area.zip: 136 Virginia files, 536 rows kept
+  2006_annual_by_area.zip: 136 Virginia files, 536 rows kept
+  2007_annual_by_area.zip: 136 Virginia files, 536 rows kept
+  2008_annual_by_area.zip: 136 Virginia files, 536 rows kept
+  2009_annual_by_area.zip: 136 Virginia files, 536 rows kept
+  2010_annual_by_area.zip: 136 Virginia files, 536 rows kept
+  2011_annual_by_area.zip: 136 Virginia files, 536 rows kept
+  2012_annual_by_area.zip: 136 Virginia files, 536 rows kept
+  2013_annual_by_area.zip: 136 Virginia files, 536 rows kept
+  2014_annual_by_area.zip: 135 Virginia files, 532 rows kept
+  2015_annual_by_area.zip: 135 Virginia files, 532 rows kept
+  2016_annual_by_area.zip: 135 Virginia files, 532 rows kept
+  2017_annual_by_area.zip: 135 Virginia files, 532 rows kept
+  2018_annual_by_area.zip: 135 Virginia files, 532 rows kept
+  2019_annual_by_area.zip: 135 Virginia files, 532 rows kept
+  2020_annual_by_area.zip: 135 Virginia files, 532 rows kept
+  2021_annual_by_area.zip: 135 Virginia files, 532 rows kept
+  2022_annual_by_area.zip: 135 Virginia files, 532 rows kept
+  2023_annual_by_area.zip: 135 Virginia files, 532 rows kept
+  2024_annual_by_area.zip: 135 Virginia files, 532 rows kept
+  2025_annual_by_area.zip: 135 Virginia files, 532 rows kept
+  2019_qtrly_by_area.zip: 135 Virginia files, 2128 rows kept
+  2020_qtrly_by_area.zip: 135 Virginia files, 2128 rows kept
+  2021_qtrly_by_area.zip: 135 Virginia files, 2128 rows kept
+  2022_qtrly_by_area.zip: 135 Virginia files, 2128 rows kept
+  2023_qtrly_by_area.zip: 135 Virginia files, 2128 rows kept
+  2024_qtrly_by_area.zip: 135 Virginia files, 2128 rows kept
+  2025_qtrly_by_area.zip: 135 Virginia files, 2128 rows kept
+  2026_qtrly_by_area.zip: 135 Virginia files, 532 rows kept
+
+STEP 3: aggregation levels used (should be one per industry)
+  10: [71]
+  23: [74]
+  238: [75]
+  44-45: [74]
+
+=== MIXED PANEL (annual to 2018, quarterly after) ===
+  duplicate rows before pivot: 0
+  localities per period (value: number of periods with that many localities):
+fips
+133    34
+134     9
+  rows: 5728   periods: 43   localities: 134
+  duplicate keys (fips, year, qtr): 0
+  rows with no QCEW record at all: 0
+  rows with missing total employment: 2
+
+=== ANNUAL-ONLY PANEL (every annual zip found) ===
+  duplicate rows before pivot: 0
+  localities per period (value: number of periods with that many localities):
+fips
+133    12
+134     9
+  rows: 2802   periods: 21   localities: 134
+  duplicate keys (fips, year, qtr): 0
+  rows with no QCEW record at all: 0
+  rows with missing total employment: 2
+
+STEP 4: suppression by year (share of locality-periods suppressed; mixed panel)
+      n_rows freq  supp_23  supp_238  supp_4445
+year                                           
+2005     134    A    0.127     0.037      0.007
+2006     134    A    0.134     0.015      0.015
+2007     134    A    0.157     0.037      0.022
+2008     134    A    0.134     0.030      0.007
+2009     134    A    0.134     0.015      0.007
+2010     134    A    0.112     0.037      0.030
+2011     134    A    0.104     0.045      0.022
+2012     134    A    0.104     0.060      0.030
+2013     134    A    0.104     0.030      0.022
+2014     133    A    0.120     0.030      0.030
+2015     133    A    0.105     0.030      0.030
+2016     133    A    0.120     0.023      0.030
+2017     133    A    0.113     0.038      0.023
+2018     133    A    0.135     0.045      0.008
+2019     532    Q    0.128     0.030      0.013
+2020     532    Q    0.115     0.034      0.013
+2021     532    Q    0.103     0.068      0.017
+2022     532    Q    0.111     0.060      0.013
+2023     532    Q    0.145     0.060      0.023
+2024     532    Q    0.139     0.038      0.019
+2025     532    Q    0.273     0.071      0.030
+2026     133    Q    0.256     0.083      0.030
+
+Saved output/tableB_mixed.csv, output/tableB_annual.csv, output/suppression_by_year_mixed.csv

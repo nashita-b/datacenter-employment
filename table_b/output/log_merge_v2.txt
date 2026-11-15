@@ -1,0 +1,103 @@
+STEP 1: base panel
+  rows in tableB_mixed.csv: 5728
+  dropped Bedford city (51515) rows: 9
+  flagged Bedford County rows through 2013 (bedford_break=1): 9
+  localities only in panel: []   only in Table A: []  (both should be empty)
+
+STEP 2: merge Table A (permits and sites)
+  rows with Table A data: 5586   without: 133
+  rows without Table A data (left blank, NOT zero):
+period_label
+2026Q1    133
+
+STEP 3: first permit dates and years since first permit
+  dc_yrs_since_first is measured from each period's END date; negative = before the first permit, blank = never a host
+  host localities by end of 2025 (any site): 19   (core only: 17)
+  localities whose only sites start in 2026 (not hosts in this panel): ['51033']
+
+STEP 4: merge region, RUCC and metro from Table C
+  rucc_edition is not in the Table C file: derived from the year (2003 to 2012, 2013 to 2022, 2023 on)
+  rows before/after: 5719/5719   missing region or metro: 0 (must be 0)
+  localities whose metro flag changes across periods: 14
+locality                         rucc_edition  metro
+Augusta County, Virginia         2003          0         8
+                                 2013          1        22
+                                 2023          1        13
+Buckingham County, Virginia      2003          0         8
+                                 2013          1        22
+                                 2023          0        13
+Caroline County, Virginia        2003          1         8
+                                 2013          1        22
+                                 2023          0        13
+Culpeper County, Virginia        2003          0         8
+                                 2013          1        22
+                                 2023          1        13
+Cumberland County, Virginia      2003          1         8
+                                 2013          0        22
+                                 2023          0        13
+Danville City, Virginia          2003          1         8
+                                 2013          0        22
+                                 2023          0        13
+Floyd County, Virginia           2003          0         8
+                                 2013          1        22
+                                 2023          1        13
+King and Queen County, Virginia  2003          1         8
+                                 2013          0        22
+                                 2023          1        13
+Louisa County, Virginia          2003          1         8
+                                 2013          0        22
+                                 2023          0        13
+Pittsylvania County, Virginia    2003          1         8
+                                 2013          0        22
+                                 2023          0        13
+Rappahannock County, Virginia    2003          0         8
+                                 2013          1        22
+                                 2023          1        13
+Staunton City, Virginia          2003          0         8
+                                 2013          1        22
+                                 2023          1        13
+Surry County, Virginia           2003          1         8
+                                 2013          0        22
+                                 2023          1        13
+Waynesboro City, Virginia        2003          0         8
+                                 2013          1        22
+                                 2023          1        13
+
+STEP 5: checks
+  rows after merges: 5719   (expected 5719)
+  duplicate keys (fips, year, qtr): 0  (must be 0)
+  dc_permits: panel total 448 vs Table A total 448  (must match)
+  dc_new_sites: panel total 165 vs Table A total 165  (must match)
+  dc_permits_deq: panel total 197 vs Table A total 197  (must match)
+  dc_new_sites_core: panel total 151 vs Table A total 151  (must match)
+  dc_cum_sites ever decreases: 0 times (must be 0)
+  dc_cum_sites_core ever decreases: 0 times (must be 0)
+  cumulative sites at end of 2025: 178 (Table A 2025Q4: 178)
+  localities where cumulative sites differ from the site_first_dates count: 0
+
+STEP 6: suppression in host localities (share of periods with the value withheld)
+                              locality first_date  supp_23_all  supp_238_all  supp_23_after_first  supp_238_after_first  supp_23_2025_on
+fips                                                                                                                                    
+51059         Fairfax County, Virginia 1995-04-20         0.00           0.0                 0.00                   0.0              0.0
+51153  Prince William County, Virginia 2001-05-16         0.00           0.0                 0.00                   0.0              0.0
+51107         Loudoun County, Virginia 2001-06-29         0.00           0.0                 0.00                   0.0              0.0
+51061        Fauquier County, Virginia 2002-06-25         0.00           0.0                 0.00                   0.0              0.0
+51167         Russell County, Virginia 2007-02-26         0.00           0.0                 0.00                   0.0              0.0
+51041    Chesterfield County, Virginia 2007-03-23         0.00           0.0                 0.00                   0.0              0.0
+51047        Culpeper County, Virginia 2008-03-21         0.09           0.0                 0.10                   0.0              0.8
+51660      Harrisonburg City, Virginia 2008-09-04         0.19           0.0                 0.12                   0.0              1.0
+51087         Henrico County, Virginia 2011-05-06         0.00           0.0                 0.00                   0.0              0.0
+51117     Mecklenburg County, Virginia 2012-02-09         0.05           0.0                 0.06                   0.0              0.4
+51001        Accomack County, Virginia 2013-01-31         0.05           0.0                 0.06                   0.0              0.0
+51810    Virginia Beach City, Virginia 2014-04-11         0.00           0.0                 0.00                   0.0              0.0
+51195            Wise County, Virginia 2016-08-23         0.00           0.0                 0.00                   0.0              0.0
+51069       Frederick County, Virginia 2019-07-11         0.00           0.0                 0.00                   0.0              0.0
+51683          Manassas City, Virginia 2022-12-06         0.88           0.0                 0.86                   0.0              0.6
+51177    Spotsylvania County, Virginia 2024-10-30         0.00           0.0                 0.00                   0.0              0.0
+51085         Hanover County, Virginia 2025-02-14         0.00           0.0                 0.00                   0.0              0.0
+51179        Stafford County, Virginia 2025-03-27         0.00           0.0                 0.00                   0.0              0.0
+51109          Louisa County, Virginia 2025-05-22         0.02           0.0                 0.25                   0.0              0.2
+  hosts with construction withheld in more than half of all periods: 1
+  hosts with construction withheld in 2025 or later: 5
+
+Saved output/tableB_v2.csv (5719 rows, 45 columns), output/host_suppression.csv

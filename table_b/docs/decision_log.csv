@@ -1,0 +1,14 @@
+date,decision,options_considered,reason,decided_by,status
+,"Annual rows for 2005-2018, quarterly rows from 2019 (2026 Q1 included)","All annual; all quarterly; mixed","Cover Table A's 2005-2025 span while giving quarterly detail for recent permits",,decided
+,"Private ownership only (own_code 5)","All ownerships; private only","One consistent definition of the outcome across industries",,decided
+,"Industries: total private (10), construction (23), specialty trades (238), retail (44-45)","Add 48-49, 53, 54","Construction and trades are the target; retail is a comparison; the rest deferred",,decided
+,"Suppressed QCEW values left blank, never zero, with a supp_ flag","Fill with zero or an estimate","Zero would be read as no employment",,decided
+,"Drop Bedford city (51515); flag Bedford County rows through 2013 (bedford_break = 1)","Merge the city into the county; drop both","Bedford city is not in Table A or Table C; the county's employment jumps in 2014 because of the merger",,decided
+,"Table A flows summed over the four quarters for annual rows; cumulative values taken at year end","Quarter 1 value; average","Keeps flows as counts for the period and cumulative counts as end-of-period stock",,decided
+,"2026 Q1 dc_ columns left blank, not zero","Fill from site_first_dates.csv","Table A does not cover 2026",,decided
+,"Host = locality with a Table A site first permitted by 2025-12-31; core-site version as a robustness check","Any 2026 site counts","Caroline County's only site starts in 2026, so it is not a host inside the panel",,decided
+,"dc_yrs_since_first measured from each period's end date","Period start date","One definition that works for annual and quarterly rows",,decided
+,"Use construction and specialty-trade values from 2025 on, or stop at 2024","Keep with a flag; stop at 2024","BLS withholds about 27% of construction values from 2025, concentrated in mid-sized places",,open
+,"One RUCC edition for all periods, or edition by year","Fixed 2025 row (RUCC_FIXED_YEAR); by year","14 localities change metro status between the 2003, 2013 and 2023 editions",,open
+,"Alexandria: Northern Virginia or Rest of Virginia","Either","Currently provisional (Rest of Virginia)",,open
+,"Exclude Manassas City from construction analyses","Keep","Construction value withheld in 88% of periods",,open
