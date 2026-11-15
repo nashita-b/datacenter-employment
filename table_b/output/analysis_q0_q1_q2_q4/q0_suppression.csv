@@ -1,0 +1,28 @@
+industry,period_block,group,rows,localities,share_suppressed
+tot,2005-2018 (annual rows),statewide,1862,133,0.0010741138560687433
+tot,2005-2018 (annual rows),host localities,266,19,0.0
+tot,2005-2018 (annual rows),never-host localities,1596,114,0.0012531328320802004
+tot,2019-2024 (quarterly rows),statewide,3192,133,0.0
+tot,2019-2024 (quarterly rows),host localities,456,19,0.0
+tot,2019-2024 (quarterly rows),never-host localities,2736,114,0.0
+tot,2025-2026Q1 (quarterly rows),statewide,665,133,0.0
+tot,2025-2026Q1 (quarterly rows),host localities,95,19,0.0
+tot,2025-2026Q1 (quarterly rows),never-host localities,570,114,0.0
+23,2005-2018 (annual rows),statewide,1862,133,0.11976369495166488
+23,2005-2018 (annual rows),host localities,266,19,0.05263157894736842
+23,2005-2018 (annual rows),never-host localities,1596,114,0.13095238095238096
+23,2019-2024 (quarterly rows),statewide,3192,133,0.12343358395989974
+23,2019-2024 (quarterly rows),host localities,456,19,0.05701754385964912
+23,2019-2024 (quarterly rows),never-host localities,2736,114,0.13450292397660818
+23,2025-2026Q1 (quarterly rows),statewide,665,133,0.26917293233082706
+23,2025-2026Q1 (quarterly rows),host localities,95,19,0.15789473684210525
+23,2025-2026Q1 (quarterly rows),never-host localities,570,114,0.28771929824561404
+238,2005-2018 (annual rows),statewide,1862,133,0.03168635875402793
+238,2005-2018 (annual rows),host localities,266,19,0.0
+238,2005-2018 (annual rows),never-host localities,1596,114,0.03696741854636591
+238,2019-2024 (quarterly rows),statewide,3192,133,0.04824561403508772
+238,2019-2024 (quarterly rows),host localities,456,19,0.0
+238,2019-2024 (quarterly rows),never-host localities,2736,114,0.056286549707602336
+238,2025-2026Q1 (quarterly rows),statewide,665,133,0.07368421052631578
+238,2025-2026Q1 (quarterly rows),host localities,95,19,0.0
+238,2025-2026Q1 (quarterly rows),never-host localities,570,114,0.08596491228070176
